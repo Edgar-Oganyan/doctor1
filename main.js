@@ -1,7 +1,7 @@
-const text = "hELLO, world";
+const name = 'Олег';
 
-const start = text.charAt(0).toUpperCase();
-const end = text.charAt(text.length - 1).toUpperCase();
-const mid = text.slice(1, text.length-1).toLowerCase();
+const age = 35;
 
-console.log(start + mid + end);
+const text = `Привет, ${name}, поздравляю с днём рождения, тебе уже ${age} лет`;
+
+console.log(text);
