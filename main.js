@@ -1,7 +1,8 @@
-const a = 10;
-const b = 20;
+const age = 17
+const limit = 18;
 
-console.log(a <= b);
-console.log(a !== b);
-console.log(b !== a);
-console.log(a === b);
+if (age >= limit) {
+    console.log('Вы взрослый');
+} else {
+    console.log('Вы маленький');
+}
