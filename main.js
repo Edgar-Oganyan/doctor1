@@ -1,3 +1,7 @@
-const a = 200 + 10 * Math.round((Math.random() * 60));
+const a = 10;
+const b = 20;
 
-console.log((a + Math.random()).toFixed(6)) ;
+console.log(a <= b);
+console.log(a !== b);
+console.log(b !== a);
+console.log(a === b);
