@@ -1,16 +1,13 @@
-const age = 1;
-name = "res";
+let text = 'ab';
+let limit = text.length * 5 - 1;
 
-if (age > 10 || name === 'Rus') {
-    console.log(true)
+text = text.toUpperCase();
+
+text = text.repeat(4);
+
+if (text.length >= limit) {
+    console.log('у вас длинный текст')
 } else {
-    console.log(false)
+    console.log('у вас короткий текст')
 }
-
-
-console.log((5 > 0) && ((2 !== 4) && ('a' !== 'A') || 0 === 1));
-//           true   &&     (true   &&    true       ||  false)
-//           true   &&     (true   ||  false)
-//           true   &&  true
-console.log(('abc' === 'abc') || (0 !== null && (true && (2 !== 4))) );
-//            true            || ...
+debugger
