@@ -1,22 +1,56 @@
-const company = {
-    id: 4,
-    name: 'Smith&Wesson',
-    address: 'Бульвар 10',
-    ceo: {
-        id: 90,
-        name: 'Алексей',
-        address: 'Центральная 3',
-        son: {
-            id: 34,
-            name: 'Макс',
-            address: 'Центральная 3',
-        }
-    },
-    son: {
-        id: 5,
-        name: 'Булки Хлебы',
-        address: 'Неаполитанская 10',
-    }
-}
+// const user ={
+//     // key: value,
+//     id: 1,
+//     name: '',
+//     email: '',
+//     password: '',
+//     address: '',
+//     phone: '',
+// }
 
-console.log(company.son.id)
+// const plan = ['Мололоко', 'Картошка', 'Капуста'];
+//
+// const list = [
+//     { id: 3, name: 'max' },
+//     { id: 2, name: 'john' },
+//     { id: 0, name: 'jake' },
+//     { id: 1, name: 'alex' },
+// ];
+
+
+
+// let c = 0;
+// c++;
+// c++;
+// c++;
+//
+// list[c].id--;
+//
+// console.log(plan[2].toUpperCase());
+// console.log(list[2].name.toUpperCase());
+// console.log(list[3].id === 0);
+
+const list = [
+    'Молоко',
+    'Хлеб',
+    'Картошка',
+    'Капуста',
+    'Сок',
+]
+
+
+list.push('Ветчина');
+list.push('Помидоры');
+list.push('Огурцы');
+
+list.pop();
+
+let res = 'ве';
+let a = 'тч';
+res += a;
+a = 'ина';
+res += a;
+
+console.log(list.includes(res));
+
+console.log(list[list.length - 1].length * 3);
