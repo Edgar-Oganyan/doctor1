@@ -1,37 +1,22 @@
-const user ={
-    id: 40,
-    age: 2,
-    name: 'Иван',
-    address: 'ул. Ленина 105 Б',
-    city: 'Москва'
-};
-
-if (user.age >= 18) {
-    if (user.city === 'Москва') {
-        if (user.address.includes('Ленина')) {
-            user.address = 'ул. Кривая 109 Б';
-        } else {
-            user.city = 'Иваново';
-            user.address = 'ул. Важная 5';
+const company = {
+    id: 4,
+    name: 'Smith&Wesson',
+    address: 'Бульвар 10',
+    ceo: {
+        id: 90,
+        name: 'Алексей',
+        address: 'Центральная 3',
+        son: {
+            id: 34,
+            name: 'Макс',
+            address: 'Центральная 3',
         }
-    } else {
-        if (user.address.includes('Капитолистов')) {
-            user.city = 'Москва';
-            user.address = 'Материалистов 3';
-        } else {
-            user.address = 'Центральная 2';
-        }
-    }
-} else {
-    if(user.age >= 16) {
-        if (user.city === 'Москва') {
-            user.city = 'Кострома';
-        } else {
-            console.log('Переселение не требуется')
-        }
-    } else {
-        console.log('Переселение не требуется')
+    },
+    son: {
+        id: 5,
+        name: 'Булки Хлебы',
+        address: 'Неаполитанская 10',
     }
 }
 
-console.log(user)
+console.log(company.son.id)
