@@ -1,19 +1,43 @@
-const isPalindrome = (text) => {
-  if (text.length < 5 || text.length > 5) {
-    return null;
-  }
-  const first = text[0];
-  const last = text[text.length - 1];
-  const mid = text[1];
-  const prelast = text[text.length - 2];
+// let counter = 1;
+//
+// let a = Math.round(Math.random() * 5 + 1);
+// let b = Math.round(Math.random() * 5 + 1);
+//
+// while (a !== b) {
+//   a = Math.round(Math.random() * 6);
+//   b = Math.round(Math.random() * 6);
+//   counter++;
+// }
+//
+// console.log(`Попыток${counter} куб=${a} куб=${b}`);
+// const duter = () => {
+//   let i = 1;
+//
+//   let a = Math.floor(Math.random() * 6 + 1);
+//   let b = Math.floor(Math.random() * 6 + 1);
+//
+//   while (a !== b) {
+//     a = Math.floor(Math.random() * 6 + 1);
+//     b = Math.floor(Math.random() * 6 + 1);
+//     i++;
+//   }
+//
+//   return {
+//     dute1: a,
+//     dure2: b,
+//     counter: i,
+//   };
+// };
+//
+// console.log(duter());
+const list = ['морковь', 'картошка', 'молоко', 'круассаны'];
 
-  const one = first === last;
-  const two = mid === prelast;
+for (let i = 0; i < list.length; i++) {
+  const item = list[i];
 
-  return one === two;
-};
+  console.log(item);
+}
 
-console.log(isPalindrome('топот'));
-console.log(isPalindrome('кабак'));
-console.log(isPalindrome('кабан'));
-console.log(isPalindrome('ка12к'));
+for (const item of list) {
+  console.log(item);
+}
