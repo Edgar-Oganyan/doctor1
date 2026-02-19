@@ -1,18 +1,14 @@
-/* const logHello = (name = 'пользователь') => {
-  console.log(`Hello ${name}!`);
-};
-logHello('Братан');
-logHello('Саша');
-logHello('Чувак');
-logHello();
-*/
-const tomatoPrice = (kg, $ = 450) => {
-  return kg * $;
-};
-console.log(tomatoPrice(1));
-console.log(tomatoPrice(0.65));
-console.log(tomatoPrice(3.289));
+export const deduplicate = (str) => {
+  let result = '';
+  let i = 0;
 
-console.log(tomatoPrice(0, 50));
-console.log(tomatoPrice(1, 22.5));
-console.log(tomatoPrice(14.96, 21.0007));
+  for (const item of str) {
+    if (item !== str[i - 1]) {
+      result += item;
+    }
+    i++;
+  }
+
+  return result;
+};
+console.log(deduplicate('uuunbbeliaaaaveeabbbblllllee'));
