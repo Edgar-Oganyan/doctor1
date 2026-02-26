@@ -1,26 +1,11 @@
-export const roundValues = (numbers) => {
-  let roundedCount = 0;
+import chalk from 'chalk';
 
-  for (let i = numbers.length - 1; i >= 0; i--) {
-    if (numbers[i] > 0 && roundedCount <= 3) {
-      numbers[i] = Math.round(numbers[i]);
+export const numbers = (a) => {
+  const colors = [chalk.red, chalk.green, chalk.blue];
 
-      roundedCount++;
-    }
+  for (let i = 0; i < a; i++) {
+    console.log(colors[i % 3](i));
   }
-
-  return numbers;
 };
 
-const array = [];
-
-for (let i = 0; i < 10; i++) {
-  array.push(Math.random() * 100);
-}
-
-const start = new Date().getTime();
-const x = roundValues(array);
-const duration = Date.now() - start;
-
-console.log(x);
-console.log(`Выполнено: '' за: ${duration} ms`);
+numbers(10);
