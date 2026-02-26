@@ -1,11 +1,16 @@
-import chalk from 'chalk';
-
-export const numbers = (a) => {
-  const colors = [chalk.red, chalk.green, chalk.blue];
-
-  for (let i = 0; i < a; i++) {
-    console.log(colors[i % 3](i));
+export const compareArrays = (a, b) => {
+  if (a.length !== b.length) {
+    return false;
   }
+
+  for (let i = 0; i < a.length - 1; i++) {
+    if (a[i] !== b[i]) {
+      return false;
+    }
+  }
+  return true;
 };
 
-numbers(10);
+console.log(compareArrays([1], [1]));
+console.log(compareArrays([1, 2, 3], [2, 1, 3]));
+console.log(compareArrays([1, 2, 3], [1, 2]));
