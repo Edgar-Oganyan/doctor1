@@ -1,16 +1,17 @@
-export const compareArrays = (a, b) => {
+export const compareObjeck = (a, b) => {
   if (a.length !== b.length) {
     return false;
   }
 
-  for (let i = 0; i < a.length - 1; i++) {
-    if (a[i] !== b[i]) {
+  for (const key in a) {
+    if (a[key] !== b[key]) {
       return false;
     }
   }
   return true;
 };
+const s = 'secret';
+const a = { id: 1, key: s, length: 2 };
+const bbb = { id: a.id, key: s, length: 2 };
 
-console.log(compareArrays([1], [1]));
-console.log(compareArrays([1, 2, 3], [2, 1, 3]));
-console.log(compareArrays([1, 2, 3], [1, 2]));
+console.log(compareObjeck(a, bbb));
