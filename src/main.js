@@ -1,17 +1,24 @@
-export const compareObjeck = (a, b) => {
-  if (a.length !== b.length) {
-    return false;
-  }
+// const user = {
+//   age: 10,
+//   name: 'John',
+//   password: '123456',
+// };
+//
+// const list = ['капуста', 'морковь', 'молоко', 'мясо'];
+//
+// console.log(list.indexOf('молоко'));
 
-  for (const key in a) {
-    if (a[key] !== b[key]) {
-      return false;
-    }
+const names = [
+  { id: 67, name: 'Антон' },
+  { id: 44, name: 'Максим' },
+  { id: 93, name: 'Анатолий' },
+  { id: 90, name: 'Александр' },
+];
+
+const printNames = (names) => {
+  for (const item of names) {
+    console.log(`(${item.id}) ${item.name} длина ${item.name.length}`);
+    console.log('-'.repeat(item.name.length));
   }
-  return true;
 };
-const s = 'secret';
-const a = { id: 1, key: s, length: 2 };
-const bbb = { id: a.id, key: s, length: 2 };
-
-console.log(compareObjeck(a, bbb));
+printNames(names);
