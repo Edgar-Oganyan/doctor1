@@ -1,24 +1,20 @@
-// const user = {
-//   age: 10,
-//   name: 'John',
-//   password: '123456',
-// };
-//
-// const list = ['капуста', 'морковь', 'молоко', 'мясо'];
-//
-// console.log(list.indexOf('молоко'));
-
-const names = [
-  { id: 67, name: 'Антон' },
-  { id: 44, name: 'Максим' },
-  { id: 93, name: 'Анатолий' },
-  { id: 90, name: 'Александр' },
-];
-
-const printNames = (names) => {
-  for (const item of names) {
-    console.log(`(${item.id}) ${item.name} длина ${item.name.length}`);
-    console.log('-'.repeat(item.name.length));
-  }
+const person = {
+  id: 8,
+  age: 35,
+  name: 'Алексей',
+  surname: 'Фролов',
+  patronymic: 'Михайлович',
+  photo: null,
 };
-printNames(names);
+
+const order = {
+  id: 3,
+  amount: 123000,
+};
+
+const { id: userId, name } = person;
+
+const { id: orderId, amount } = order;
+
+console.log(userId, orderId);
+console.log(name, amount);
