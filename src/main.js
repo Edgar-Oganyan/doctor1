@@ -1,20 +1,13 @@
-const check = (a, b) => {
-  if (a.length !== b.length) {
-    return false;
-  }
-  for (let i = 0; i < a.length; i++) {
-    if (a[i] !== b[a.length - 1 - i]) {
-      return false;
+const arr = [5, 8, 1, 3];
+const shuffle = (src) => {
+  const result = [];
+
+  while (result.length < src.length) {
+    const a = Math.floor(Math.random() * src.length);
+    if (!result.includes(src[a])) {
+      result.push(src[a]);
     }
   }
-  return true;
+  return result;
 };
-
-console.log(check([1, 2, 3], [3, 2, 1]));
-console.log(check([1], [3]));
-console.log(check([], []));
-console.log(check([1, 1, 1], [1, 1, 1]));
-console.log(check([1, 7, 9, 2], [2, 9, 7, 1]));
-
-console.log(check([1, 2, 1], [1, 1, 2]));
-console.log(check([1, 2, 1], [1]));
+console.log(shuffle(arr));
